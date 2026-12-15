@@ -31,6 +31,14 @@ public class InsertionSort {
     }
 }
 
+/*
+
+Time Complexity = bestcase - O(n)
+                  Avg and Worst cse - O(n ^ 2)
+Space Complexity = O(1)
+it is A STABLE sorting technique also INPLACE
+   * stable mean the if same elements are there then the sorting order dont change
+*/
 
 /*  Shifting Approach Instade of Swapping
 

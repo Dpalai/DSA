@@ -34,3 +34,11 @@ public class SelectionSort {
         System.out.println(Arrays.toString(arr));
     }
 }
+
+/*
+
+Time Complexity =O(n ^ 2)
+Space Complexity = O(1)
+it is not  STABLE sorting technique but is  INPLACE
+   * stable mean the if same elements are there then the sorting order dont change
+*/
