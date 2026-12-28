@@ -5,7 +5,7 @@ import java.util.Scanner;
 //leet code - 567
 public class PermutationInString {
     static boolean isPermutationPresent(String s1,String s2){
-        int freq1[] = new int[26];
+        int freq1[] = new int[26]; // if we work with only Uppercase or nly Lowercase we will take 26
         int freq2[] = new int[26];
 
         if(s1.length() > s2.length()){
