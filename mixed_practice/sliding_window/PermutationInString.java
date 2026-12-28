@@ -2,7 +2,7 @@ package DSA.mixed_practice.sliding_window;
 
 import java.util.Arrays;
 import java.util.Scanner;
-
+//leet code - 567
 public class PermutationInString {
     static boolean isPermutationPresent(String s1,String s2){
         int freq1[] = new int[26];
